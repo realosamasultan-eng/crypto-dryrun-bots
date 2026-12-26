@@ -1,7 +1,7 @@
 {
   "version": 1,
   "dry_run": true,
-  "updated_at_iso": "2026-12-26T13:06:13.319287+00:00",
+  "updated_at_iso": "2026-12-26T19:59:12.074341+00:00",
   "bots": {
     "TrendBreakout": {
       "name": "TrendBreakout",
@@ -19,7 +19,7 @@
         "NEAR/USDT",
         "TAO/USDT"
       ],
-      "last_processed_open_ms": 1798272000000,
+      "last_processed_open_ms": 1798286400000,
       "next_trade_id": 1,
       "open_trades": [],
       "closed_trades": [],
@@ -57,6 +57,12 @@
         {
           "time_ms": 1798286400000,
           "time_utc": "2026-12-26 12:00:00 UTC",
+          "equity": 1000.0,
+          "cash": 1000.0
+        },
+        {
+          "time_ms": 1798300800000,
+          "time_utc": "2026-12-26 16:00:00 UTC",
           "equity": 1000.0,
           "cash": 1000.0
         }
@@ -175,7 +181,7 @@
         "SAGA/USDT",
         "POL/USDT"
       ],
-      "last_processed_open_ms": 1798272000000,
+      "last_processed_open_ms": 1798286400000,
       "next_trade_id": 1,
       "open_trades": [],
       "closed_trades": [],
@@ -213,6 +219,12 @@
         {
           "time_ms": 1798286400000,
           "time_utc": "2026-12-26 12:00:00 UTC",
+          "equity": 1000.0,
+          "cash": 1000.0
+        },
+        {
+          "time_ms": 1798300800000,
+          "time_utc": "2026-12-26 16:00:00 UTC",
           "equity": 1000.0,
           "cash": 1000.0
         }
@@ -235,7 +247,7 @@
         "SOL/USDT",
         "BNB/USDT"
       ],
-      "last_processed_open_ms": 1798272000000,
+      "last_processed_open_ms": 1798286400000,
       "next_trade_id": 1,
       "open_trades": [],
       "closed_trades": [],
@@ -273,6 +285,12 @@
         {
           "time_ms": 1798286400000,
           "time_utc": "2026-12-26 12:00:00 UTC",
+          "equity": 1000.0,
+          "cash": 1000.0
+        },
+        {
+          "time_ms": 1798300800000,
+          "time_utc": "2026-12-26 16:00:00 UTC",
           "equity": 1000.0,
           "cash": 1000.0
         }
@@ -309,7 +327,7 @@
         "UNI/USDT",
         "FIL/USDT"
       ],
-      "last_processed_open_ms": 1798272000000,
+      "last_processed_open_ms": 1798286400000,
       "next_trade_id": 1,
       "open_trades": [],
       "closed_trades": [],
@@ -319,15 +337,21 @@
           "time_utc": "2026-12-26 12:00:00 UTC",
           "equity": 1000.0,
           "cash": 1000.0
+        },
+        {
+          "time_ms": 1798300800000,
+          "time_utc": "2026-12-26 16:00:00 UTC",
+          "equity": 1000.0,
+          "cash": 1000.0
         }
       ],
       "last_signals": [],
       "notes": []
     }
   },
-  "last_closed_candle_open_ms": 1798272000000,
-  "last_closed_candle_open_utc": "2026-12-26 08:00:00 UTC",
-  "last_closed_candle_close_utc": "2026-12-26 12:00:00 UTC",
+  "last_closed_candle_open_ms": 1798286400000,
+  "last_closed_candle_open_utc": "2026-12-26 12:00:00 UTC",
+  "last_closed_candle_close_utc": "2026-12-26 16:00:00 UTC",
   "fetch": {
     "requested": 102,
     "succeeded": 102,

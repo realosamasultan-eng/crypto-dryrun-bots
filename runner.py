@@ -395,6 +395,20 @@ BOTS = {
         "kind": "squeeze",
         "timeframe": "4h",
     },
+    "VolatilitySqueeze18": {
+        "label": "VolatilitySqueeze18",
+        "port_note": "local squeeze18 twin",
+        "pairs": ["BTC/USDT", "ETH/USDT", "XRP/USDT", "ADA/USDT", "DOGE/USDT", "LTC/USDT",
+                  "LINK/USDT", "TRX/USDT", "XLM/USDT", "ETC/USDT", "BCH/USDT", "ATOM/USDT",
+                  "DOT/USDT", "SOL/USDT", "AVAX/USDT", "NEAR/USDT", "UNI/USDT", "FIL/USDT"],
+        "stake_amount": 100.0,
+        "max_open_trades": 6,
+        "wallet": 1000.0,
+        "tradable_balance_ratio": 0.99,
+        "stoploss": -0.08,
+        "kind": "squeeze",
+        "timeframe": "4h",
+    },
 }
 
 

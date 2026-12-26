@@ -1,7 +1,7 @@
 {
   "version": 1,
   "dry_run": true,
-  "updated_at_iso": "2026-12-26T05:11:15.986547+00:00",
+  "updated_at_iso": "2026-12-26T13:06:13.319287+00:00",
   "bots": {
     "TrendBreakout": {
       "name": "TrendBreakout",
@@ -19,7 +19,7 @@
         "NEAR/USDT",
         "TAO/USDT"
       ],
-      "last_processed_open_ms": 1798243200000,
+      "last_processed_open_ms": 1798272000000,
       "next_trade_id": 1,
       "open_trades": [],
       "closed_trades": [],
@@ -45,6 +45,18 @@
         {
           "time_ms": 1798257600000,
           "time_utc": "2026-12-26 04:00:00 UTC",
+          "equity": 1000.0,
+          "cash": 1000.0
+        },
+        {
+          "time_ms": 1798272000000,
+          "time_utc": "2026-12-26 08:00:00 UTC",
+          "equity": 1000.0,
+          "cash": 1000.0
+        },
+        {
+          "time_ms": 1798286400000,
+          "time_utc": "2026-12-26 12:00:00 UTC",
           "equity": 1000.0,
           "cash": 1000.0
         }
@@ -163,7 +175,7 @@
         "SAGA/USDT",
         "POL/USDT"
       ],
-      "last_processed_open_ms": 1798243200000,
+      "last_processed_open_ms": 1798272000000,
       "next_trade_id": 1,
       "open_trades": [],
       "closed_trades": [],
@@ -189,6 +201,18 @@
         {
           "time_ms": 1798257600000,
           "time_utc": "2026-12-26 04:00:00 UTC",
+          "equity": 1000.0,
+          "cash": 1000.0
+        },
+        {
+          "time_ms": 1798272000000,
+          "time_utc": "2026-12-26 08:00:00 UTC",
+          "equity": 1000.0,
+          "cash": 1000.0
+        },
+        {
+          "time_ms": 1798286400000,
+          "time_utc": "2026-12-26 12:00:00 UTC",
           "equity": 1000.0,
           "cash": 1000.0
         }
@@ -211,7 +235,7 @@
         "SOL/USDT",
         "BNB/USDT"
       ],
-      "last_processed_open_ms": 1798243200000,
+      "last_processed_open_ms": 1798272000000,
       "next_trade_id": 1,
       "open_trades": [],
       "closed_trades": [],
@@ -239,18 +263,74 @@
           "time_utc": "2026-12-26 04:00:00 UTC",
           "equity": 1000.0,
           "cash": 1000.0
+        },
+        {
+          "time_ms": 1798272000000,
+          "time_utc": "2026-12-26 08:00:00 UTC",
+          "equity": 1000.0,
+          "cash": 1000.0
+        },
+        {
+          "time_ms": 1798286400000,
+          "time_utc": "2026-12-26 12:00:00 UTC",
+          "equity": 1000.0,
+          "cash": 1000.0
+        }
+      ],
+      "last_signals": [],
+      "notes": []
+    },
+    "VolatilitySqueeze18": {
+      "name": "VolatilitySqueeze18",
+      "strategy": "VolatilitySqueeze18",
+      "timeframe": "4h",
+      "starting_wallet": 1000.0,
+      "cash": 1000.0,
+      "stake_amount": 100.0,
+      "max_open_trades": 6,
+      "fee": 0.001,
+      "pairs": [
+        "BTC/USDT",
+        "ETH/USDT",
+        "XRP/USDT",
+        "ADA/USDT",
+        "DOGE/USDT",
+        "LTC/USDT",
+        "LINK/USDT",
+        "TRX/USDT",
+        "XLM/USDT",
+        "ETC/USDT",
+        "BCH/USDT",
+        "ATOM/USDT",
+        "DOT/USDT",
+        "SOL/USDT",
+        "AVAX/USDT",
+        "NEAR/USDT",
+        "UNI/USDT",
+        "FIL/USDT"
+      ],
+      "last_processed_open_ms": 1798272000000,
+      "next_trade_id": 1,
+      "open_trades": [],
+      "closed_trades": [],
+      "equity_curve": [
+        {
+          "time_ms": 1798286400000,
+          "time_utc": "2026-12-26 12:00:00 UTC",
+          "equity": 1000.0,
+          "cash": 1000.0
         }
       ],
       "last_signals": [],
       "notes": []
     }
   },
-  "last_closed_candle_open_ms": 1798243200000,
-  "last_closed_candle_open_utc": "2026-12-26 00:00:00 UTC",
-  "last_closed_candle_close_utc": "2026-12-26 04:00:00 UTC",
+  "last_closed_candle_open_ms": 1798272000000,
+  "last_closed_candle_open_utc": "2026-12-26 08:00:00 UTC",
+  "last_closed_candle_close_utc": "2026-12-26 12:00:00 UTC",
   "fetch": {
-    "requested": 101,
-    "succeeded": 101,
+    "requested": 102,
+    "succeeded": 102,
     "failed": [],
     "source": "https://data-api.binance.vision/api/v3/klines"
   }

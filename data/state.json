@@ -1,7 +1,7 @@
 {
   "version": 1,
   "dry_run": true,
-  "updated_at_iso": "2026-12-27T15:11:43.089780+00:00",
+  "updated_at_iso": "2026-12-27T20:28:46.798233+00:00",
   "bots": {
     "TrendBreakout": {
       "name": "TrendBreakout",
@@ -19,7 +19,7 @@
         "NEAR/USDT",
         "TAO/USDT"
       ],
-      "last_processed_open_ms": 1798358400000,
+      "last_processed_open_ms": 1798387200000,
       "next_trade_id": 2,
       "open_trades": [
         {
@@ -34,10 +34,10 @@
           "entry_fee": 0.1,
           "stoploss": 170.26018018018019,
           "stoploss_pct": -0.0981981981981982,
-          "high_water": 189.5,
-          "mark_price": 184.9,
-          "unrealized_pnl": -2.2636122881355902,
-          "unrealized_pnl_pct": -0.02261350937198392,
+          "high_water": 189.6,
+          "mark_price": 186.5,
+          "unrealized_pnl": -1.4170021186440636,
+          "unrealized_pnl_pct": -0.014155865321119517,
           "enter_tag": ""
         }
       ],
@@ -113,6 +113,18 @@
           "time_ms": 1798372800000,
           "time_utc": "2026-12-27 12:00:00 UTC",
           "equity": 997.73638771,
+          "cash": 899.9
+        },
+        {
+          "time_ms": 1798387200000,
+          "time_utc": "2026-12-27 16:00:00 UTC",
+          "equity": 997.47182203,
+          "cash": 899.9
+        },
+        {
+          "time_ms": 1798401600000,
+          "time_utc": "2026-12-27 20:00:00 UTC",
+          "equity": 998.58299788,
           "cash": 899.9
         }
       ],
@@ -230,7 +242,7 @@
         "SAGA/USDT",
         "POL/USDT"
       ],
-      "last_processed_open_ms": 1798358400000,
+      "last_processed_open_ms": 1798387200000,
       "next_trade_id": 1,
       "open_trades": [],
       "closed_trades": [],
@@ -304,6 +316,18 @@
         {
           "time_ms": 1798372800000,
           "time_utc": "2026-12-27 12:00:00 UTC",
+          "equity": 1000.0,
+          "cash": 1000.0
+        },
+        {
+          "time_ms": 1798387200000,
+          "time_utc": "2026-12-27 16:00:00 UTC",
+          "equity": 1000.0,
+          "cash": 1000.0
+        },
+        {
+          "time_ms": 1798401600000,
+          "time_utc": "2026-12-27 20:00:00 UTC",
           "equity": 1000.0,
           "cash": 1000.0
         }
@@ -326,7 +350,7 @@
         "SOL/USDT",
         "BNB/USDT"
       ],
-      "last_processed_open_ms": 1798358400000,
+      "last_processed_open_ms": 1798387200000,
       "next_trade_id": 1,
       "open_trades": [],
       "closed_trades": [],
@@ -400,6 +424,18 @@
         {
           "time_ms": 1798372800000,
           "time_utc": "2026-12-27 12:00:00 UTC",
+          "equity": 1000.0,
+          "cash": 1000.0
+        },
+        {
+          "time_ms": 1798387200000,
+          "time_utc": "2026-12-27 16:00:00 UTC",
+          "equity": 1000.0,
+          "cash": 1000.0
+        },
+        {
+          "time_ms": 1798401600000,
+          "time_utc": "2026-12-27 20:00:00 UTC",
           "equity": 1000.0,
           "cash": 1000.0
         }
@@ -436,7 +472,7 @@
         "UNI/USDT",
         "FIL/USDT"
       ],
-      "last_processed_open_ms": 1798358400000,
+      "last_processed_open_ms": 1798387200000,
       "next_trade_id": 2,
       "open_trades": [
         {
@@ -451,10 +487,10 @@
           "entry_fee": 0.1,
           "stoploss": 4.449707895486407,
           "stoploss_pct": -0.04471706837990419,
-          "high_water": 4.658,
-          "mark_price": 4.592,
-          "unrealized_pnl": -1.615500214684431,
-          "unrealized_pnl_pct": -0.01613886328356075,
+          "high_water": 4.705,
+          "mark_price": 4.647,
+          "unrealized_pnl": -0.43591670244740044,
+          "unrealized_pnl_pct": -0.0043548122122617425,
           "enter_tag": "squeeze_breakout"
         }
       ],
@@ -501,20 +537,27 @@
           "time_utc": "2026-12-27 12:00:00 UTC",
           "equity": 998.38449979,
           "cash": 899.9
-        }
-      ],
-      "last_signals": [
+        },
         {
-          "pair": "UNI/USDT",
-          "candle_open_utc": "2026-12-27 08:00:00 UTC"
+          "time_ms": 1798387200000,
+          "time_utc": "2026-12-27 16:00:00 UTC",
+          "equity": 999.5640833,
+          "cash": 899.9
+        },
+        {
+          "time_ms": 1798401600000,
+          "time_utc": "2026-12-27 20:00:00 UTC",
+          "equity": 999.5640833,
+          "cash": 899.9
         }
       ],
+      "last_signals": [],
       "notes": []
     }
   },
-  "last_closed_candle_open_ms": 1798358400000,
-  "last_closed_candle_open_utc": "2026-12-27 08:00:00 UTC",
-  "last_closed_candle_close_utc": "2026-12-27 12:00:00 UTC",
+  "last_closed_candle_open_ms": 1798387200000,
+  "last_closed_candle_open_utc": "2026-12-27 16:00:00 UTC",
+  "last_closed_candle_close_utc": "2026-12-27 20:00:00 UTC",
   "fetch": {
     "requested": 102,
     "succeeded": 102,

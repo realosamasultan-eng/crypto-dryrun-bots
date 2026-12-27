@@ -1,15 +1,15 @@
 {
   "dry_run": true,
   "title": "Cloud Dry-Run Bots",
-  "updated_at_utc": "2026-12-27 15:11:43 UTC",
-  "updated_at_pkt": "2026-12-27 20:11:43 PKT",
-  "last_closed_candle_open_utc": "2026-12-27 08:00:00 UTC",
-  "last_closed_candle_close_utc": "2026-12-27 12:00:00 UTC",
+  "updated_at_utc": "2026-12-27 20:28:46 UTC",
+  "updated_at_pkt": "2026-12-28 01:28:46 PKT",
+  "last_closed_candle_open_utc": "2026-12-27 16:00:00 UTC",
+  "last_closed_candle_close_utc": "2026-12-27 20:00:00 UTC",
   "summary": {
     "starting_wallet": 4000.0,
-    "equity": 3996.12088749718,
-    "pnl": -3.879112502820135,
-    "pnl_pct": -0.0009697781257050338,
+    "equity": 3998.1470811789086,
+    "pnl": -1.8529188210914072,
+    "pnl_pct": -0.0004632297052728518,
     "open_trades": 2,
     "closed_trades": 0
   },
@@ -34,11 +34,11 @@
       "stake_amount": 100.0,
       "max_open_trades": 3,
       "metrics": {
-        "equity": 997.7363877118644,
+        "equity": 998.5829978813559,
         "cash": 899.9,
         "starting_wallet": 1000.0,
-        "pnl": -2.2636122881356187,
-        "pnl_pct": -0.0022636122881356186,
+        "pnl": -1.4170021186440636,
+        "pnl_pct": -0.0014170021186440636,
         "closed_count": 0,
         "open_count": 1,
         "wins": 0,
@@ -61,10 +61,10 @@
           "entry_fee": 0.1,
           "stoploss": 170.26018018018019,
           "stoploss_pct": -0.0981981981981982,
-          "high_water": 189.5,
-          "mark_price": 184.9,
-          "unrealized_pnl": -2.2636122881355902,
-          "unrealized_pnl_pct": -0.02261350937198392,
+          "high_water": 189.6,
+          "mark_price": 186.5,
+          "unrealized_pnl": -1.4170021186440636,
+          "unrealized_pnl_pct": -0.014155865321119517,
           "enter_tag": ""
         }
       ],
@@ -141,11 +141,23 @@
           "time_utc": "2026-12-27 12:00:00 UTC",
           "equity": 997.73638771,
           "cash": 899.9
+        },
+        {
+          "time_ms": 1798387200000,
+          "time_utc": "2026-12-27 16:00:00 UTC",
+          "equity": 997.47182203,
+          "cash": 899.9
+        },
+        {
+          "time_ms": 1798401600000,
+          "time_utc": "2026-12-27 20:00:00 UTC",
+          "equity": 998.58299788,
+          "cash": 899.9
         }
       ],
       "last_signals": [],
-      "last_processed_open_ms": 1798358400000,
-      "last_processed_candle_utc": "2026-12-27 08:00:00 UTC"
+      "last_processed_open_ms": 1798387200000,
+      "last_processed_candle_utc": "2026-12-27 16:00:00 UTC"
     },
     {
       "name": "TrendBreakoutBTC",
@@ -344,11 +356,23 @@
           "time_utc": "2026-12-27 12:00:00 UTC",
           "equity": 1000.0,
           "cash": 1000.0
+        },
+        {
+          "time_ms": 1798387200000,
+          "time_utc": "2026-12-27 16:00:00 UTC",
+          "equity": 1000.0,
+          "cash": 1000.0
+        },
+        {
+          "time_ms": 1798401600000,
+          "time_utc": "2026-12-27 20:00:00 UTC",
+          "equity": 1000.0,
+          "cash": 1000.0
         }
       ],
       "last_signals": [],
-      "last_processed_open_ms": 1798358400000,
-      "last_processed_candle_utc": "2026-12-27 08:00:00 UTC"
+      "last_processed_open_ms": 1798387200000,
+      "last_processed_candle_utc": "2026-12-27 16:00:00 UTC"
     },
     {
       "name": "VolatilitySqueezeBreakout",
@@ -451,11 +475,23 @@
           "time_utc": "2026-12-27 12:00:00 UTC",
           "equity": 1000.0,
           "cash": 1000.0
+        },
+        {
+          "time_ms": 1798387200000,
+          "time_utc": "2026-12-27 16:00:00 UTC",
+          "equity": 1000.0,
+          "cash": 1000.0
+        },
+        {
+          "time_ms": 1798401600000,
+          "time_utc": "2026-12-27 20:00:00 UTC",
+          "equity": 1000.0,
+          "cash": 1000.0
         }
       ],
       "last_signals": [],
-      "last_processed_open_ms": 1798358400000,
-      "last_processed_candle_utc": "2026-12-27 08:00:00 UTC"
+      "last_processed_open_ms": 1798387200000,
+      "last_processed_candle_utc": "2026-12-27 16:00:00 UTC"
     },
     {
       "name": "VolatilitySqueeze18",
@@ -484,11 +520,11 @@
       "stake_amount": 100.0,
       "max_open_trades": 6,
       "metrics": {
-        "equity": 998.3844997853155,
+        "equity": 999.5640832975525,
         "cash": 899.9,
         "starting_wallet": 1000.0,
-        "pnl": -1.6155002146845163,
-        "pnl_pct": -0.0016155002146845162,
+        "pnl": -0.4359167024474573,
+        "pnl_pct": -0.0004359167024474573,
         "closed_count": 0,
         "open_count": 1,
         "wins": 0,
@@ -496,7 +532,7 @@
         "win_rate": null,
         "profit_factor": null,
         "profit_factor_infinite": false,
-        "max_drawdown": 0.0016155002146845162
+        "max_drawdown": 0.00161550021000005
       },
       "open_trades": [
         {
@@ -511,10 +547,10 @@
           "entry_fee": 0.1,
           "stoploss": 4.449707895486407,
           "stoploss_pct": -0.04471706837990419,
-          "high_water": 4.658,
-          "mark_price": 4.592,
-          "unrealized_pnl": -1.615500214684431,
-          "unrealized_pnl_pct": -0.01613886328356075,
+          "high_water": 4.705,
+          "mark_price": 4.647,
+          "unrealized_pnl": -0.43591670244740044,
+          "unrealized_pnl_pct": -0.0043548122122617425,
           "enter_tag": "squeeze_breakout"
         }
       ],
@@ -561,16 +597,23 @@
           "time_utc": "2026-12-27 12:00:00 UTC",
           "equity": 998.38449979,
           "cash": 899.9
-        }
-      ],
-      "last_signals": [
+        },
         {
-          "pair": "UNI/USDT",
-          "candle_open_utc": "2026-12-27 08:00:00 UTC"
+          "time_ms": 1798387200000,
+          "time_utc": "2026-12-27 16:00:00 UTC",
+          "equity": 999.5640833,
+          "cash": 899.9
+        },
+        {
+          "time_ms": 1798401600000,
+          "time_utc": "2026-12-27 20:00:00 UTC",
+          "equity": 999.5640833,
+          "cash": 899.9
         }
       ],
-      "last_processed_open_ms": 1798358400000,
-      "last_processed_candle_utc": "2026-12-27 08:00:00 UTC"
+      "last_signals": [],
+      "last_processed_open_ms": 1798387200000,
+      "last_processed_candle_utc": "2026-12-27 16:00:00 UTC"
     }
   ],
   "disclaimer": "Paper trading only. Dry-run results are not real profit and do not guarantee future results."

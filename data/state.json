@@ -1,7 +1,7 @@
 {
   "version": 1,
   "dry_run": true,
-  "updated_at_iso": "2026-12-29T22:04:44.092044+00:00",
+  "updated_at_iso": "2026-12-30T05:37:30.376703+00:00",
   "bots": {
     "TrendBreakout": {
       "name": "TrendBreakout",
@@ -19,7 +19,7 @@
         "NEAR/USDT",
         "TAO/USDT"
       ],
-      "last_processed_open_ms": 1798560000000,
+      "last_processed_open_ms": 1798588800000,
       "next_trade_id": 2,
       "open_trades": [
         {
@@ -35,9 +35,9 @@
           "stoploss": 170.26018018018019,
           "stoploss_pct": -0.0981981981981982,
           "high_water": 189.6,
-          "mark_price": 174.8,
-          "unrealized_pnl": -7.60783898305084,
-          "unrealized_pnl_pct": -0.07600238744306534,
+          "mark_price": 171.5,
+          "unrealized_pnl": -9.353972457627123,
+          "unrealized_pnl_pct": -0.09344627829797326,
           "enter_tag": ""
         }
       ],
@@ -198,6 +198,18 @@
           "time_utc": "2026-12-29 20:00:00 UTC",
           "equity": 992.39216102,
           "cash": 899.9
+        },
+        {
+          "time_ms": 1798588800000,
+          "time_utc": "2026-12-30 00:00:00 UTC",
+          "equity": 993.71498941,
+          "cash": 899.9
+        },
+        {
+          "time_ms": 1798603200000,
+          "time_utc": "2026-12-30 04:00:00 UTC",
+          "equity": 990.64602754,
+          "cash": 899.9
         }
       ],
       "last_signals": [],
@@ -314,7 +326,7 @@
         "SAGA/USDT",
         "POL/USDT"
       ],
-      "last_processed_open_ms": 1798560000000,
+      "last_processed_open_ms": 1798588800000,
       "next_trade_id": 1,
       "open_trades": [],
       "closed_trades": [],
@@ -472,6 +484,18 @@
         {
           "time_ms": 1798574400000,
           "time_utc": "2026-12-29 20:00:00 UTC",
+          "equity": 1000.0,
+          "cash": 1000.0
+        },
+        {
+          "time_ms": 1798588800000,
+          "time_utc": "2026-12-30 00:00:00 UTC",
+          "equity": 1000.0,
+          "cash": 1000.0
+        },
+        {
+          "time_ms": 1798603200000,
+          "time_utc": "2026-12-30 04:00:00 UTC",
           "equity": 1000.0,
           "cash": 1000.0
         }
@@ -494,7 +518,7 @@
         "SOL/USDT",
         "BNB/USDT"
       ],
-      "last_processed_open_ms": 1798560000000,
+      "last_processed_open_ms": 1798588800000,
       "next_trade_id": 1,
       "open_trades": [],
       "closed_trades": [],
@@ -652,6 +676,18 @@
         {
           "time_ms": 1798574400000,
           "time_utc": "2026-12-29 20:00:00 UTC",
+          "equity": 1000.0,
+          "cash": 1000.0
+        },
+        {
+          "time_ms": 1798588800000,
+          "time_utc": "2026-12-30 00:00:00 UTC",
+          "equity": 1000.0,
+          "cash": 1000.0
+        },
+        {
+          "time_ms": 1798603200000,
+          "time_utc": "2026-12-30 04:00:00 UTC",
           "equity": 1000.0,
           "cash": 1000.0
         }
@@ -688,7 +724,7 @@
         "UNI/USDT",
         "FIL/USDT"
       ],
-      "last_processed_open_ms": 1798560000000,
+      "last_processed_open_ms": 1798588800000,
       "next_trade_id": 3,
       "open_trades": [],
       "closed_trades": [
@@ -855,15 +891,27 @@
           "time_utc": "2026-12-29 20:00:00 UTC",
           "equity": 989.801235,
           "cash": 989.801235
+        },
+        {
+          "time_ms": 1798588800000,
+          "time_utc": "2026-12-30 00:00:00 UTC",
+          "equity": 989.801235,
+          "cash": 989.801235
+        },
+        {
+          "time_ms": 1798603200000,
+          "time_utc": "2026-12-30 04:00:00 UTC",
+          "equity": 989.801235,
+          "cash": 989.801235
         }
       ],
       "last_signals": [],
       "notes": []
     }
   },
-  "last_closed_candle_open_ms": 1798560000000,
-  "last_closed_candle_open_utc": "2026-12-29 16:00:00 UTC",
-  "last_closed_candle_close_utc": "2026-12-29 20:00:00 UTC",
+  "last_closed_candle_open_ms": 1798588800000,
+  "last_closed_candle_open_utc": "2026-12-30 00:00:00 UTC",
+  "last_closed_candle_close_utc": "2026-12-30 04:00:00 UTC",
   "fetch": {
     "requested": 102,
     "succeeded": 102,

@@ -1,10 +1,10 @@
 {
   "dry_run": true,
   "title": "Cloud Dry-Run Bots",
-  "updated_at_utc": "2026-12-30 15:53:58 UTC",
-  "updated_at_pkt": "2026-12-30 20:53:58 PKT",
-  "last_closed_candle_open_utc": "2026-12-30 08:00:00 UTC",
-  "last_closed_candle_close_utc": "2026-12-30 12:00:00 UTC",
+  "updated_at_utc": "2026-12-30 21:54:49 UTC",
+  "updated_at_pkt": "2026-12-31 02:54:49 PKT",
+  "last_closed_candle_open_utc": "2026-12-30 16:00:00 UTC",
+  "last_closed_candle_close_utc": "2026-12-30 20:00:00 UTC",
   "summary": {
     "starting_wallet": 4000.0,
     "equity": 3979.791234998219,
@@ -249,11 +249,23 @@
           "time_utc": "2026-12-30 12:00:00 UTC",
           "equity": 989.99,
           "cash": 989.99
+        },
+        {
+          "time_ms": 1798646400000,
+          "time_utc": "2026-12-30 16:00:00 UTC",
+          "equity": 989.99,
+          "cash": 989.99
+        },
+        {
+          "time_ms": 1798660800000,
+          "time_utc": "2026-12-30 20:00:00 UTC",
+          "equity": 989.99,
+          "cash": 989.99
         }
       ],
       "last_signals": [],
-      "last_processed_open_ms": 1798617600000,
-      "last_processed_candle_utc": "2026-12-30 08:00:00 UTC"
+      "last_processed_open_ms": 1798646400000,
+      "last_processed_candle_utc": "2026-12-30 16:00:00 UTC"
     },
     {
       "name": "TrendBreakoutBTC",
@@ -560,11 +572,23 @@
           "time_utc": "2026-12-30 12:00:00 UTC",
           "equity": 1000.0,
           "cash": 1000.0
+        },
+        {
+          "time_ms": 1798646400000,
+          "time_utc": "2026-12-30 16:00:00 UTC",
+          "equity": 1000.0,
+          "cash": 1000.0
+        },
+        {
+          "time_ms": 1798660800000,
+          "time_utc": "2026-12-30 20:00:00 UTC",
+          "equity": 1000.0,
+          "cash": 1000.0
         }
       ],
       "last_signals": [],
-      "last_processed_open_ms": 1798617600000,
-      "last_processed_candle_utc": "2026-12-30 08:00:00 UTC"
+      "last_processed_open_ms": 1798646400000,
+      "last_processed_candle_utc": "2026-12-30 16:00:00 UTC"
     },
     {
       "name": "VolatilitySqueezeBreakout",
@@ -775,11 +799,23 @@
           "time_utc": "2026-12-30 12:00:00 UTC",
           "equity": 1000.0,
           "cash": 1000.0
+        },
+        {
+          "time_ms": 1798646400000,
+          "time_utc": "2026-12-30 16:00:00 UTC",
+          "equity": 1000.0,
+          "cash": 1000.0
+        },
+        {
+          "time_ms": 1798660800000,
+          "time_utc": "2026-12-30 20:00:00 UTC",
+          "equity": 1000.0,
+          "cash": 1000.0
         }
       ],
       "last_signals": [],
-      "last_processed_open_ms": 1798617600000,
-      "last_processed_candle_utc": "2026-12-30 08:00:00 UTC"
+      "last_processed_open_ms": 1798646400000,
+      "last_processed_candle_utc": "2026-12-30 16:00:00 UTC"
     },
     {
       "name": "VolatilitySqueeze18",
@@ -1011,11 +1047,23 @@
           "time_utc": "2026-12-30 12:00:00 UTC",
           "equity": 989.801235,
           "cash": 989.801235
+        },
+        {
+          "time_ms": 1798646400000,
+          "time_utc": "2026-12-30 16:00:00 UTC",
+          "equity": 989.801235,
+          "cash": 989.801235
+        },
+        {
+          "time_ms": 1798660800000,
+          "time_utc": "2026-12-30 20:00:00 UTC",
+          "equity": 989.801235,
+          "cash": 989.801235
         }
       ],
       "last_signals": [],
-      "last_processed_open_ms": 1798617600000,
-      "last_processed_candle_utc": "2026-12-30 08:00:00 UTC"
+      "last_processed_open_ms": 1798646400000,
+      "last_processed_candle_utc": "2026-12-30 16:00:00 UTC"
     }
   ],
   "disclaimer": "Paper trading only. Dry-run results are not real profit and do not guarantee future results."

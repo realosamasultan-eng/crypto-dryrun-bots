@@ -1,7 +1,7 @@
 {
   "version": 1,
   "dry_run": true,
-  "updated_at_iso": "2027-01-01T12:21:08.533029+00:00",
+  "updated_at_iso": "2027-01-01T22:01:03.443536+00:00",
   "bots": {
     "TrendBreakout": {
       "name": "TrendBreakout",
@@ -19,7 +19,7 @@
         "NEAR/USDT",
         "TAO/USDT"
       ],
-      "last_processed_open_ms": 1798790400000,
+      "last_processed_open_ms": 1798819200000,
       "next_trade_id": 5,
       "open_trades": [
         {
@@ -35,9 +35,9 @@
           "stoploss": 46107.42172072071,
           "stoploss_pct": -0.09819819819819842,
           "high_water": 51475.19,
-          "mark_price": 49431.81,
-          "unrealized_pnl": -3.514426643191001,
-          "unrealized_pnl_pct": -0.03510915727463538,
+          "mark_price": 47831.47,
+          "unrealized_pnl": -6.641355567416838,
+          "unrealized_pnl_pct": -0.06634720846570268,
           "enter_tag": ""
         },
         {
@@ -53,9 +53,9 @@
           "stoploss": 1483.5180720720718,
           "stoploss_pct": -0.0981981981981983,
           "high_water": 1656.15,
-          "mark_price": 1613.39,
-          "unrealized_pnl": -2.123232587261242,
-          "unrealized_pnl_pct": -0.021211114757854567,
+          "mark_price": 1570.17,
+          "unrealized_pnl": -4.747865123460528,
+          "unrealized_pnl_pct": -0.04743122001459069,
           "enter_tag": ""
         },
         {
@@ -70,10 +70,10 @@
           "entry_fee": 0.1,
           "stoploss": 2.3933819819819817,
           "stoploss_pct": -0.0981981981981983,
-          "high_water": 2.732,
-          "mark_price": 2.704,
-          "unrealized_pnl": 1.6820648078372358,
-          "unrealized_pnl_pct": 0.01680384423413822,
+          "high_water": 2.744,
+          "mark_price": 2.603,
+          "unrealized_pnl": -2.1197061039939626,
+          "unrealized_pnl_pct": -0.021175885154784843,
           "enter_tag": ""
         }
       ],
@@ -349,6 +349,18 @@
           "time_utc": "2027-01-01 12:00:00 UTC",
           "equity": 986.03440558,
           "cash": 689.69
+        },
+        {
+          "time_ms": 1798819200000,
+          "time_utc": "2027-01-01 16:00:00 UTC",
+          "equity": 984.70742441,
+          "cash": 689.69
+        },
+        {
+          "time_ms": 1798833600000,
+          "time_utc": "2027-01-01 20:00:00 UTC",
+          "equity": 976.48107321,
+          "cash": 689.69
         }
       ],
       "last_signals": [],
@@ -465,7 +477,7 @@
         "SAGA/USDT",
         "POL/USDT"
       ],
-      "last_processed_open_ms": 1798790400000,
+      "last_processed_open_ms": 1798819200000,
       "next_trade_id": 11,
       "open_trades": [
         {
@@ -481,9 +493,9 @@
           "stoploss": 46107.42172072071,
           "stoploss_pct": -0.09819819819819842,
           "high_water": 51475.19,
-          "mark_price": 49431.81,
-          "unrealized_pnl": -3.1629839788719067,
-          "unrealized_pnl_pct": -0.03510915727463544,
+          "mark_price": 47831.47,
+          "unrealized_pnl": -5.977220010675154,
+          "unrealized_pnl_pct": -0.06634720846570268,
           "enter_tag": "breakout_btc_basic"
         },
         {
@@ -499,9 +511,9 @@
           "stoploss": 1483.5180720720718,
           "stoploss_pct": -0.0981981981981983,
           "high_water": 1656.15,
-          "mark_price": 1613.39,
-          "unrealized_pnl": -1.9109093285351264,
-          "unrealized_pnl_pct": -0.02121111475785466,
+          "mark_price": 1570.17,
+          "unrealized_pnl": -4.273078611114485,
+          "unrealized_pnl_pct": -0.0474312200145908,
           "enter_tag": "breakout_btc_basic"
         },
         {
@@ -517,9 +529,9 @@
           "stoploss": 903.1545045045044,
           "stoploss_pct": -0.0981981981981983,
           "high_water": 1078.1,
-          "mark_price": 1029.8,
-          "unrealized_pnl": 2.360642036944583,
-          "unrealized_pnl_pct": 0.026203152813237682,
+          "mark_price": 1005.1,
+          "unrealized_pnl": 0.14319121318023065,
+          "unrealized_pnl_pct": 0.0015894240557246158,
           "enter_tag": "breakout_btc_basic"
         },
         {
@@ -534,10 +546,10 @@
           "entry_fee": 0.09,
           "stoploss": 2.3933819819819817,
           "stoploss_pct": -0.0981981981981983,
-          "high_water": 2.732,
-          "mark_price": 2.704,
-          "unrealized_pnl": 1.513858327053498,
-          "unrealized_pnl_pct": 0.01680384423413806,
+          "high_water": 2.744,
+          "mark_price": 2.603,
+          "unrealized_pnl": -1.907735493594572,
+          "unrealized_pnl_pct": -0.021175885154784906,
           "enter_tag": "breakout_btc_basic"
         },
         {
@@ -553,9 +565,9 @@
           "stoploss": 4.534259459459459,
           "stoploss_pct": -0.09819819819819808,
           "high_water": 5.034,
-          "mark_price": 4.856,
-          "unrealized_pnl": -3.2556801909307893,
-          "unrealized_pnl_pct": -0.03613808625741802,
+          "mark_price": 4.677,
+          "unrealized_pnl": -6.456533412887836,
+          "unrealized_pnl_pct": -0.07166759255064753,
           "enter_tag": "breakout_btc_basic"
         },
         {
@@ -570,10 +582,10 @@
           "entry_fee": 0.09,
           "stoploss": 0.003337568468468468,
           "stoploss_pct": -0.0981981981981983,
-          "high_water": 0.003886,
-          "mark_price": 0.003744,
-          "unrealized_pnl": 0.8646176708997615,
-          "unrealized_pnl_pct": 0.009597265744253097,
+          "high_water": 0.003972,
+          "mark_price": 0.003633,
+          "unrealized_pnl": -1.831953526074031,
+          "unrealized_pnl_pct": -0.020334704474126216,
           "enter_tag": "breakout_btc_basic"
         },
         {
@@ -589,9 +601,9 @@
           "stoploss": 0.9018018018018017,
           "stoploss_pct": -0.0981981981981983,
           "high_water": 1.0001,
-          "mark_price": 0.9998,
-          "unrealized_pnl": -0.19798200000001032,
-          "unrealized_pnl_pct": -0.002197602397602512,
+          "mark_price": 0.9997,
+          "unrealized_pnl": -0.20697300000000496,
+          "unrealized_pnl_pct": -0.0022974025974026526,
           "enter_tag": "breakout_btc_basic"
         }
       ],
@@ -903,6 +915,18 @@
           "time_utc": "2027-01-01 12:00:00 UTC",
           "equity": 971.75117448,
           "cash": 344.90961194
+        },
+        {
+          "time_ms": 1798819200000,
+          "time_utc": "2027-01-01 16:00:00 UTC",
+          "equity": 970.72752155,
+          "cash": 344.90961194
+        },
+        {
+          "time_ms": 1798833600000,
+          "time_utc": "2027-01-01 20:00:00 UTC",
+          "equity": 955.0293091,
+          "cash": 344.90961194
         }
       ],
       "last_signals": [],
@@ -923,7 +947,7 @@
         "SOL/USDT",
         "BNB/USDT"
       ],
-      "last_processed_open_ms": 1798790400000,
+      "last_processed_open_ms": 1798819200000,
       "next_trade_id": 1,
       "open_trades": [],
       "closed_trades": [],
@@ -1179,6 +1203,18 @@
           "time_utc": "2027-01-01 12:00:00 UTC",
           "equity": 1000.0,
           "cash": 1000.0
+        },
+        {
+          "time_ms": 1798819200000,
+          "time_utc": "2027-01-01 16:00:00 UTC",
+          "equity": 1000.0,
+          "cash": 1000.0
+        },
+        {
+          "time_ms": 1798833600000,
+          "time_utc": "2027-01-01 20:00:00 UTC",
+          "equity": 1000.0,
+          "cash": 1000.0
         }
       ],
       "last_signals": [],
@@ -1213,7 +1249,7 @@
         "UNI/USDT",
         "FIL/USDT"
       ],
-      "last_processed_open_ms": 1798790400000,
+      "last_processed_open_ms": 1798819200000,
       "next_trade_id": 3,
       "open_trades": [],
       "closed_trades": [
@@ -1476,15 +1512,27 @@
           "time_utc": "2027-01-01 12:00:00 UTC",
           "equity": 989.801235,
           "cash": 989.801235
+        },
+        {
+          "time_ms": 1798819200000,
+          "time_utc": "2027-01-01 16:00:00 UTC",
+          "equity": 989.801235,
+          "cash": 989.801235
+        },
+        {
+          "time_ms": 1798833600000,
+          "time_utc": "2027-01-01 20:00:00 UTC",
+          "equity": 989.801235,
+          "cash": 989.801235
         }
       ],
       "last_signals": [],
       "notes": []
     }
   },
-  "last_closed_candle_open_ms": 1798790400000,
-  "last_closed_candle_open_utc": "2027-01-01 08:00:00 UTC",
-  "last_closed_candle_close_utc": "2027-01-01 12:00:00 UTC",
+  "last_closed_candle_open_ms": 1798819200000,
+  "last_closed_candle_open_utc": "2027-01-01 16:00:00 UTC",
+  "last_closed_candle_close_utc": "2027-01-01 20:00:00 UTC",
   "fetch": {
     "requested": 102,
     "succeeded": 102,
